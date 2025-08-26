@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "./scripts/build.sh",
+    "dev": "node init && next dev",
+    "build": "node init && ./scripts/build.sh",
     "export": "echo deprecated",
     "build2": "./scripts/build.sh",
-    "start": "next start",
+    "start": "node init && next start",
     "serve": "serve out"
   },
   "dependencies": {
